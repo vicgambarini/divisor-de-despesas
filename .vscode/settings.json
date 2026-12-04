@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "01_Codigo_Fonte/.vscode",
+        "01_Codigo_Fonte"
+    ],
+    "java.project.referencedLibraries": [
+        "01_Codigo_Fonte\\lib\\mysql-connector-j-26.10.0.jar"
+    ]
+}
